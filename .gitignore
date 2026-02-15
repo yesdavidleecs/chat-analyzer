@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 data/
 .env
+markdowns/
 
 # Virtual env
 venv/
